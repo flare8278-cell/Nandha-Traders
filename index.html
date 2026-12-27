@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nandha Traders | Indian Rice Supplier, Perambalur</title>
+<meta name="description" content="Nandha Traders, Perambalur, Tamil Nadu – premium Indian rice varieties for importers, wholesalers, distributors and food businesses. Indian Roots. Global Connections. Quality in Every Grain." />
+<meta property="og:title" content="Nandha Traders | Indian Rice Supplier" />
+<meta property="og:description" content="Explore Indian rice varieties from Nandha Traders, Perambalur, Tamil Nadu. Send a product or bulk sourcing enquiry." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="logo-nandha-approved.png" type="image/png" />
+<meta name="theme-color" content="#063F2A" />
+<link rel="stylesheet" href="fonts/fonts.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="site.css">
+
+<style>
+  html{scroll-padding-top:5.5rem}
+  #enquiryForm ::placeholder{color:rgba(35,45,40,.62)}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto !important}
+  }
+  details[open] .faq-ic{transform:rotate(45deg)}
+  details summary::-webkit-details-marker{display:none}
+
+  /* Section layouts */
+  .hero-shade{background:linear-gradient(90deg,rgba(6,63,42,.96) 0%,rgba(6,63,42,.88) 42%,rgba(6,63,42,.35) 100%)}
+  .hero-facts{margin-top:2.75rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.22);font-size:.9rem;color:rgba(255,255,255,.8)}
+  .rate-note{display:grid;gap:.75rem 2.5rem;padding:1.75rem 0;border-bottom:1px solid #e5dcbe}
+  .rate-note a,.text-link{font-weight:700;color:#064526;text-decoration:underline;text-decoration-color:#d69a08;text-decoration-thickness:2px;text-underline-offset:.28em}
+  .rate-note a:hover,.text-link:hover{color:#80600b}
+  .aims{display:grid;gap:2rem;margin-top:4rem;padding-top:2rem;border-top:1px solid #e5dcbe}
+  .aims h3{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;color:#064526}
+  .aims p{margin-top:.5rem;line-height:1.7;color:rgba(35,45,40,.82)}
+
+  /* Shapes: panels and photos are square, things you press or type in get 3px */
+  .btn,.field{border-radius:3px}
+
+  .menu-links a:not(.btn){padding:.65rem 0}
+  .variety-index{display:flex;gap:0 1.35rem;overflow-x:auto;scrollbar-width:none;white-space:nowrap;font-size:.875rem;font-weight:600}
+  .variety-index::-webkit-scrollbar{display:none}
+  .variety-index a{display:block;padding:.75rem 0}
+  .variety-index a:hover{color:#fff;text-decoration:underline;text-underline-offset:.3em}
+
+  .lede{font-family:Fraunces,serif;font-weight:600;font-size:clamp(1.15rem,1.7vw,1.3rem);line-height:1.55;color:#232d28}
+  .about-text{max-width:62ch}
+
+  .products-layout{display:grid;gap:2.5rem;margin-top:2.5rem}
+  .products-photo img{width:100%}
+  .products-photo figcaption{margin-top:.75rem;font-size:.85rem;color:rgba(35,45,40,.78)}
+  .cat-group+.cat-group{margin-top:2.5rem}
+  .cat-group h3{padding-bottom:.6rem;border-bottom:2px solid #064526;font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;color:#064526}
+  .variety{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;align-items:baseline;min-height:44px;padding:.7rem 0;border-bottom:1px solid #d9cfae;color:#064526}
+  .variety b{font-weight:700}
+  .variety small{grid-column:1;font-size:.9rem;color:rgba(35,45,40,.82)}
+  .variety span{grid-column:2;grid-row:1;font-size:.85rem;font-weight:600;color:#735608;text-decoration:underline;text-underline-offset:.25em}
+  .variety:hover{background:#faf8f1}
+  .cat-group li{scroll-margin-top:7rem}
+  .cat-group li:target .variety{box-shadow:inset 0 -2px #d69a08}
+
+  .why-layout{display:grid;gap:2rem}
+  .why-list>div{padding:1.4rem 0;border-top:1px solid #e5dcbe}
+  .why-list>div:first-child{border-top:0;padding-top:0}
+  .why-list dt{font-weight:700;font-size:1.1rem;color:#064526}
+  .why-list dd{margin:.3rem 0 0;line-height:1.65;color:rgba(35,45,40,.8)}
+
+  .buyers{font-family:Fraunces,serif;font-weight:600;font-size:clamp(1.5rem,3.6vw,2.6rem);line-height:1.35;color:#f2d07e;max-width:22em}
+
+  .faq-layout{display:grid;gap:2rem}
+  .faq-item{border-bottom:1px solid #d9cfae}
+  .faq-item summary{padding:1.1rem 0}
+  .faq-item p{padding:0 2.5rem 1.25rem 0;line-height:1.7;color:rgba(35,45,40,.82)}
+
+  .registrations{padding:5rem 0}
+  .reg-table{width:100%;margin-top:2rem;text-align:left;font-size:.95rem}
+  .reg-table th,.reg-table td{padding:.95rem 1.25rem .95rem 0;border-bottom:1px solid #e5dcbe;vertical-align:top}
+  .reg-table thead th{font-size:.85rem;font-weight:600;color:rgba(35,45,40,.75);border-bottom:2px solid #064526}
+  .reg-table tbody th{font-weight:700;color:#064526}
+  .reg-table small{display:block;font-size:.85rem;font-weight:400;color:rgba(35,45,40,.78)}
+
+  .contact-list>div{padding:1rem 0;border-top:1px solid rgba(255,255,255,.16)}
+  .contact-list dt{font-size:.85rem;color:rgba(255,255,255,.75)}
+  .contact-list dd{margin:.15rem 0 0;font-weight:600;line-height:1.6;overflow-wrap:anywhere}
+  .contact-list a:hover{color:#e5b84c}
+  .contact-list .phone{font-family:Fraunces,serif;font-size:1.75rem;color:#f2d07e}
+
+  .quote-form{align-self:start;background:#fff;color:#232d28;border-top:4px solid #d69a08;padding:1.5rem}
+  .quote-form h3{padding-bottom:1rem;border-bottom:1px solid #e5dcbe}
+  .quote-fields{display:grid;gap:1.1rem;margin-top:1.25rem}
+  .quote-fields label{display:block;margin-bottom:.35rem;font-size:.875rem;font-weight:600;color:#064526}
+  .field{width:100%;min-height:48px;padding:.7rem .85rem;border:1px solid #8b9189;background:#fff;font-size:1rem}
+  .field:focus{outline:2px solid #064526;outline-offset:1px;border-color:#064526}
+
+  a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #80600b;outline-offset:3px}
+  .on-dark a:focus-visible{outline-color:#f2d07e}
+  @media (min-width:40rem){
+    .quote-form{padding:2rem}
+    .quote-fields{grid-template-columns:1fr 1fr}
+    .quote-fields .wide{grid-column:1/-1}
+  }
+  @media (max-width:47.99rem){
+    .reg-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+    .reg-table tr{display:block;padding:1rem 0;border-bottom:1px solid #e5dcbe}
+    .reg-table tbody{display:block}
+    .reg-table th,.reg-table td{display:block;padding:.15rem 0;border:0}
+    .reg-table td a{display:inline-block;padding:.6rem 0}
+  }
+  @media (min-width:48rem){
+    .rate-note{grid-template-columns:1fr auto;align-items:center}
+    .aims{grid-template-columns:5fr 6fr;gap:4rem}
+  }
+  @media (min-width:64rem){
+    .products-layout{grid-template-columns:5fr 7fr;gap:4rem;align-items:start}
+    .products-photo{position:sticky;top:7rem}
+    .variety{grid-template-columns:12rem 1fr auto}
+    .variety small{grid-column:2}
+    .variety span{grid-column:3}
+    .why-layout{grid-template-columns:5fr 7fr;gap:4rem}
+    .faq-layout{grid-template-columns:4fr 8fr;gap:4rem}
+  }
+
+  /* Items appear as you reach them. Everyone gets the fade; movement is added
+     further down only for visitors who have animations switched on. */
+  .pop-wait{opacity:0}
+  .pop-in,.reg-table tbody tr.pop-in{transition:opacity .7s ease-out var(--pop-delay,0ms)}
+  @media print{.pop-wait,.pop-wait img{opacity:1!important;transform:none!important;clip-path:none!important}}
+
+  /* Rice variety pop-up */
+  .rice-pop{width:min(27rem,calc(100% - 2rem));margin:auto;padding:1.75rem;background:#faf8f1;color:#232d28;border-top:4px solid #d69a08;border-radius:3px;box-shadow:0 18px 50px rgba(6,63,42,.35)}
+  .rice-pop::backdrop{background:rgba(6,63,42,.65)}
+  .rice-pop h2{padding-right:3rem;font-family:Fraunces,serif;font-weight:700;font-size:1.75rem;line-height:1.2;color:#064526}
+  .rice-pop p{margin-top:.6rem;line-height:1.6}
+  .rice-pop-close{position:absolute;top:1rem;right:1rem;width:44px;height:44px;font-size:1.1rem;color:#064526}
+  .rice-pop-actions{display:grid;gap:.6rem;margin-top:1.4rem}
+  .rice-pop-actions .btn{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.6rem 1rem;font-weight:700;border:1px solid #064526;color:#064526}
+  .rice-pop-actions .btn:first-child{background:#064526;color:#fff}
+  .rice-pop-actions .btn:hover{background:#0d5c35;color:#fff}
+  @media (max-width:39.99rem){
+    .rice-pop{width:100%;max-width:100%;margin:auto 0 0;padding-bottom:calc(1.75rem + env(safe-area-inset-bottom,0px))}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    @keyframes pop-open{from{opacity:0;transform:translateY(24px) scale(.94)}}
+    @keyframes pop-fade{from{opacity:0}}
+    .rice-pop[open]{animation:pop-open .32s cubic-bezier(.2,1.3,.4,1)}
+    .rice-pop[open]::backdrop{animation:pop-fade .2s ease-out}
+    .pop-wait{opacity:0;transform:translateY(16px) scale(.97)}
+    .pop-in{transition:opacity .45s ease-out,transform .5s cubic-bezier(.2,1.3,.4,1);transition-delay:var(--pop-delay,0ms)}
+    .btn{transition:background-color .15s,color .15s,transform .15s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn:active{transform:scale(.97)}
+  }
+
+  /* Menu shows the section you are in */
+  .main-nav a{padding:.5rem 0;background:linear-gradient(#d69a08,#d69a08) 0 100%/0 2px no-repeat}
+  .main-nav a:hover,.main-nav a[aria-current]{background-size:100% 2px}
+  .menu-links a[aria-current]{color:#80600b}
+
+  /* A gold rule marks the rice row you are on */
+  .variety{background:linear-gradient(#d69a08,#d69a08) 0 100%/0 2px no-repeat}
+  .variety:hover,.variety:focus-visible{background-color:#faf8f1;background-size:100% 2px}
+  .reg-table tbody tr:hover{background:#f3eedf}
+
+  @media (prefers-reduced-motion:no-preference){
+    :root{interpolate-size:allow-keywords}
+    .main-nav a,.variety{transition:background-size .3s ease-out,background-color .2s,color .15s}
+    .reg-table tbody tr{transition:background-color .2s}
+
+    @keyframes hero-settle{from{transform:scale(1.07)}}
+    @keyframes hero-rise{from{opacity:0;transform:translateY(18px)}}
+    #home img{animation:hero-settle 5s cubic-bezier(.2,.6,.2,1)}
+    #home h1 span,#home h1+div>*{animation:hero-rise .6s cubic-bezier(.2,.7,.2,1) backwards}
+    #home h1 span+span{animation-delay:.12s}
+    #home h1+div>*{animation-delay:.24s}
+    #home h1+div>*+*{animation-delay:.34s}
+
+    .reg-table tbody tr.pop-in{transition:opacity .45s ease-out var(--pop-delay,0ms),transform .5s ease-out var(--pop-delay,0ms)}
+    .cat-group.pop-wait,.quote-form.pop-wait{transform:none}
+    #about img.pop-wait{transform:scale(.88)}
+    #about img.pop-in{transition:opacity .7s ease-out,transform .9s cubic-bezier(.2,.8,.2,1)}
+    .wipe.pop-wait{opacity:1;transform:none}
+    .wipe img{clip-path:inset(0)}
+    .wipe.pop-wait img{clip-path:inset(0 100% 0 0)}
+    .wipe.products-photo.pop-wait img{clip-path:inset(100% 0 0 0)}
+    .wipe.pop-in img{transition:clip-path .9s cubic-bezier(.6,0,.2,1)}
+
+    .faq-item::details-content{height:0;overflow:clip;transition:height .3s ease-out,content-visibility .3s allow-discrete}
+    .faq-item[open]::details-content{height:auto}
+
+    @keyframes picked{from{background-color:#f2d07e}}
+    .picked{animation:picked 1.6s ease-out}
+  }
+</style>
+<link rel="canonical" href="https://www.nandhatraders.com/">
+<meta property="og:image" content="https://www.nandhatraders.com/rice.jpg">
+<meta name="twitter:image" content="https://www.nandhatraders.com/rice.jpg">
+</head>
+<body class="bg-linen-50 text-slateink font-sans antialiased">
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:p-3">Skip to main content</a>
+
+<!-- TOP STRIP -->
+<div class="on-dark hidden md:block bg-forest-900 text-white/80 text-xs">
+  <div class="max-w-7xl mx-auto px-5 h-9 flex items-center justify-between">
+    <span>Kadai Veedi, Poolambadi, Perambalur</span>
+    <span class="flex gap-6"><a href="tel:+919344830263" class="hover:text-harvest-400"><i class="fa-solid fa-phone mr-1.5" aria-hidden="true"></i>+91 93448 30263</a><span><i class="fa-regular fa-clock mr-1.5" aria-hidden="true"></i>Mon – Sat · 9 AM – 7 PM</span></span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="top" class="sticky top-0 z-50 bg-linen-50 border-b border-linen-200">
+  <div class="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3 sm:gap-4 group shrink-0" aria-label="Nandha Traders - Home">
+      <div class="h-12 w-12 sm:h-14 sm:w-14 bg-white p-1 border border-linen-200 flex items-center justify-center shrink-0">
+        <img src="logo-nandha-approved.png" alt="Nandha Traders official logo" class="h-full w-full object-contain" width="1254" height="1254" />
+      </div>
+      <div class="flex flex-col justify-center">
+        <span class="font-display font-bold text-lg sm:text-2xl text-forest-800 tracking-tight leading-none group-hover:text-harvest-600 transition">NANDHA TRADERS</span>
+        <span class="text-[10px] sm:text-xs font-semibold text-harvest-600 tracking-wider uppercase mt-1 leading-none">Rice Suppliers</span>
+      </div>
+    </a>
+    <nav class="main-nav hidden lg:flex items-center gap-5 xl:gap-8 text-xs xl:text-sm font-semibold text-forest-800">
+      <a href="#home" class="hover:text-harvest-600 transition">Home</a>
+      <a href="#about" class="hover:text-harvest-600 transition">About Us</a>
+      <a href="#products" class="hover:text-harvest-600 transition">Products</a>
+      <a href="#why" class="hover:text-harvest-600 transition">Why Choose Us</a>
+      <a href="#contact" class="hover:text-harvest-600 transition">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="https://wa.me/919344830263" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 bg-forest-800 hover:bg-forest-700 text-white text-sm font-semibold px-5 py-3 btn transition"><i class="fa-brands fa-whatsapp text-lg text-harvest-400" aria-hidden="true"></i> WhatsApp us</a>
+      <button id="menuBtn" class="lg:hidden w-11 h-11 btn border border-linen-200 text-forest-800 bg-white" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i class="fa-solid fa-bars" aria-hidden="true"></i><i class="fa-solid fa-xmark hidden" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-linen-200 bg-linen-50">
+    <nav class="menu-links flex flex-col px-5 py-4 font-semibold text-forest-800">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a>
+      <a href="https://wa.me/919344830263" class="mt-2 inline-flex justify-center items-center gap-2 bg-forest-800 text-white px-5 py-3 btn"><i class="fa-brands fa-whatsapp text-harvest-400"></i> WhatsApp us</a>
+    </nav>
+  </div>
+</header>
+<div id="menuScrim" class="hidden lg:hidden fixed inset-0 z-40 bg-forest-900/60"></div>
+
+<!-- HERO -->
+<main id="main-content" tabindex="-1">
+<section id="home" class="on-dark relative overflow-hidden bg-forest-900">
+  <div class="absolute inset-0">
+    <img src="rice.jpg" alt="Bowls of South Indian rice varieties" class="w-full h-full object-cover" width="1200" height="912" />
+    <div class="absolute inset-0 hero-shade"></div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 pt-20 pb-24 md:py-36">
+    <div class="max-w-4xl text-white">
+      <h1 class="font-display text-[2.1rem] sm:text-5xl lg:text-[3.25rem] xl:text-[3.65rem] font-bold leading-[1.14]">
+        <span class="block">Every Grain Has a Story.</span>
+        <span class="block text-harvest-400">Every Partnership Has a Purpose.</span>
+      </h1>
+      <div class="max-w-2xl">
+        <p class="mt-6 text-lg text-white/85 leading-relaxed">We are rice traders from Perambalur, Tamil Nadu. We supply everyday rice like Idli and Ponni, and traditional varieties like Seeraga Samba, Karuppu Kavuni and Mappillai Samba, to shops, kitchens and wholesale buyers.</p>
+        <div class="mt-9 flex flex-col sm:flex-row gap-4">
+          <a href="#enquiryForm" class="inline-flex items-center justify-center bg-harvest-500 hover:bg-harvest-400 text-forest-900 font-bold px-7 py-4 btn transition">Request a Quote</a>
+          <a href="#products" class="inline-flex items-center justify-center border border-white/40 hover:bg-white/10 text-white font-semibold px-7 py-4 btn transition">See our rice varieties</a>
+        </div>
+        <p class="hero-facts">In the grain trade since 2000. Open Monday to Saturday, 9 AM to 7 PM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VARIETY INDEX -->
+<nav class="on-dark bg-forest-800 text-harvest-300" aria-label="Rice varieties">
+  <ul class="variety-index max-w-7xl mx-auto px-5" role="list"><li><a href="#idli-rice">Idli Rice</a></li><li><a href="#ponni-rice">Ponni Rice</a></li><li><a href="#boiled-rice">Boiled Rice</a></li><li><a href="#raw-rice">Raw Rice</a></li><li><a href="#seeraga-samba">Seeraga Samba</a></li><li><a href="#sona-masoori">Sona Masoori</a></li><li><a href="#ponni-boiled-rice">Ponni Boiled Rice</a></li><li><a href="#karuppu-kavuni">Karuppu Kavuni</a></li><li><a href="#mappillai-samba">Mappillai Samba</a></li><li><a href="#kichili-samba">Kichili Samba</a></li><li><a href="#broken-rice">Broken Rice</a></li></ul>
+</nav>
+
+<!-- RATES -->
+<section class="max-w-7xl mx-auto px-5" aria-label="Current rates">
+  <div class="rate-note">
+    <p class="text-slateink/80 leading-relaxed"><strong class="text-forest-800">Looking for today's rate?</strong> Rice prices move with the market, so we quote on the day. Tell us the variety and how much you need.</p>
+    <a href="tel:+919344830263" class="whitespace-nowrap">Call +91 93448 30263</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="max-w-7xl mx-auto px-5 py-24">
+  <div class="grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 about-text">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-800 leading-tight">Rooted in Perambalur. Connected to the world.</h2>
+      <p class="lede mt-6">Nandha Traders is a trading firm in Poolambadi, Perambalur. We have been in the grain trade since 2000, and rice is what we know best.</p>
+      <p class="mt-4 text-slateink/80 leading-relaxed text-base sm:text-lg">Our buyers are food businesses, wholesalers, distributors and retailers. Some want the same Ponni every time. Others are looking for a heritage rice their customers have started asking for. Tell us how you plan to use it and we will suggest what suits.</p>
+    </div>
+    <div class="lg:col-span-5 flex justify-center">
+      <img src="logo-nandha-approved.png" alt="Nandha Traders emblem with Lord Murugan, peacock and paddy" class="w-80" width="1254" height="1254" loading="lazy" />
+    </div>
+  </div>
+  <div class="aims">
+    <div id="mission">
+      <h3>Our Mission</h3>
+      <p>To bring authentic Tamil Nadu rice to businesses through careful sourcing, clear communication and dependable trade.</p>
+    </div>
+    <div id="vision">
+      <h3>Our Vision</h3>
+      <p>To build lasting partnerships that connect Indian agriculture with food businesses across the world.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="bg-linen-100 py-20">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="max-w-3xl">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-800">Our rice collection</h2>
+      <p class="mt-4 text-slateink/80">Eleven varieties, from daily staples to heritage grains. Choose one to add it to the quote form.</p>
+    </div>
+    <div class="products-layout">
+      <figure class="products-photo wipe">
+        <img src="rice.jpg" alt="Idli, Ponni, Mappillai Samba, Karuppu Kavuni and Seeraga Samba rice, each labelled" loading="lazy" width="1200" height="912" />
+        <figcaption>Idli, Ponni, Mappillai Samba, Karuppu Kavuni and Seeraga Samba.</figcaption>
+      </figure>
+      <div id="riceList">
+        <div class="cat-group">
+          <h3>Everyday rice</h3>
+          <ul role="list">
+            <li id="idli-rice"><a class="variety" href="#enquiryForm" data-variety="Idli Rice"><b>Idli Rice</b><small>For idli and dosa batter</small><span>Ask for rate</span></a></li>
+            <li id="ponni-rice"><a class="variety" href="#enquiryForm" data-variety="Ponni Rice"><b>Ponni Rice</b><small>Everyday meals rice</small><span>Ask for rate</span></a></li>
+            <li id="boiled-rice"><a class="variety" href="#enquiryForm" data-variety="Boiled Rice"><b>Boiled Rice</b><small>Parboiled, for daily cooking</small><span>Ask for rate</span></a></li>
+            <li id="raw-rice"><a class="variety" href="#enquiryForm" data-variety="Raw Rice"><b>Raw Rice</b><small>For pongal, sweets and rice flour</small><span>Ask for rate</span></a></li>
+            <li id="sona-masoori"><a class="variety" href="#enquiryForm" data-variety="Sona Masoori"><b>Sona Masoori</b><small>Light, medium-grain rice</small><span>Ask for rate</span></a></li>
+            <li id="ponni-boiled-rice"><a class="variety" href="#enquiryForm" data-variety="Ponni Boiled Rice"><b>Ponni Boiled Rice</b><small>Parboiled Ponni for full meals</small><span>Ask for rate</span></a></li>
+            <li id="broken-rice"><a class="variety" href="#enquiryForm" data-variety="Broken Rice"><b>Broken Rice</b><small>For kanji, upma and batter</small><span>Ask for rate</span></a></li>
+          </ul>
+        </div>
+        <div class="cat-group">
+          <h3>Traditional and heritage rice</h3>
+          <ul role="list">
+            <li id="seeraga-samba"><a class="variety" href="#enquiryForm" data-variety="Seeraga Samba"><b>Seeraga Samba</b><small>Small, aromatic grain for biryani</small><span>Ask for rate</span></a></li>
+            <li id="karuppu-kavuni"><a class="variety" href="#enquiryForm" data-variety="Karuppu Kavuni"><b>Karuppu Kavuni</b><small>Black heritage rice, often used in sweets</small><span>Ask for rate</span></a></li>
+            <li id="mappillai-samba"><a class="variety" href="#enquiryForm" data-variety="Mappillai Samba"><b>Mappillai Samba</b><small>Red heritage rice</small><span>Ask for rate</span></a></li>
+            <li id="kichili-samba"><a class="variety" href="#enquiryForm" data-variety="Kichili Samba"><b>Kichili Samba</b><small>Fine traditional rice for daily meals</small><span>Ask for rate</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="max-w-7xl mx-auto px-5 py-24">
+  <div class="why-layout">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-800 leading-tight">A trading partner you can build on</h2>
+    <dl class="why-list">
+      <div><dt>We buy close to home</dt><dd>Our rice comes through trade networks in Tamil Nadu that we have worked with over the years.</dd></div>
+      <div><dt>We choose for the way you cook or sell</dt><dd>A biryani kitchen and a kirana shop need different rice. We select with that in mind.</dd></div>
+      <div><dt>Dispatch is planned around your order</dt><dd>We arrange transport once we know the quantity, the destination and when you need it.</dd></div>
+      <div><dt>Prices are discussed plainly</dt><dd>You speak to us directly about the rate, the packing and the delivery.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- WHO WE SUPPLY -->
+<section class="bg-forest-900 text-white py-20">
+  <div class="max-w-7xl mx-auto px-5">
+    <h2 class="font-semibold text-white/85">Who we supply across South India</h2>
+    <p class="buyers mt-4">Hotels and restaurants, caterers, tiffin centres, hostels and institutions, kirana shops and distributors.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="max-w-7xl mx-auto px-5 py-24 grid lg:grid-cols-2 gap-14 items-center">
+  <figure class="wipe">
+    <img src="paddy-field.jpg" alt="Paddy field with coconut palms behind it in Tamil Nadu" loading="lazy" width="1600" height="939" class="w-full h-80 md:h-[28rem] object-cover object-bottom" />
+    <figcaption class="mt-3 text-sm text-slateink/75">A paddy field in Tamil Nadu. Photo: <a style="text-decoration:underline" href="https://commons.wikimedia.org/wiki/File:Paddy_field_scenes,_Tamil_Nadu_-_panoramio.jpg">Suresh Babunair</a>, <a style="text-decoration:underline" href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, resized.</figcaption>
+  </figure>
+  <div>
+    <h2 class="font-display text-3xl md:text-4xl font-bold text-forest-800">From the paddy field to your godown</h2>
+    <ol class="mt-8 space-y-6" id="steps"></ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-linen-100 py-20">
+  <div class="max-w-7xl mx-auto px-5 faq-layout">
+    <div>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-forest-800">Questions buyers ask us</h2>
+      <p class="mt-4 text-slateink/80">Something else? <a class="text-link" href="https://wa.me/919344830263" target="_blank" rel="noopener">Message us on WhatsApp</a>.</p>
+    </div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<!-- EXPORT REGISTRATIONS -->
+<section id="registrations" class="registrations" aria-labelledby="registrations-title">
+  <div class="max-w-7xl mx-auto px-5">
+    <h2 id="registrations-title" class="font-display text-3xl md:text-4xl font-bold text-forest-800">Our registrations</h2>
+    <p class="mt-4 text-slateink/80">Ask us for a registration number and we will share it. Our FSSAI details are not available at present.</p>
+    <table class="reg-table">
+      <thead><tr><th scope="col">Registration</th><th scope="col">Issued by</th><th scope="col">Number</th><th scope="col">Official site</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">IEC<small>Import Export Code</small></th><td>DGFT</td><td>Available on request</td><td><a class="text-link" href="https://www.dgft.gov.in/CP/">DGFT portal</a></td></tr>
+        <tr><th scope="row">MSME<small>Udyam Registration</small></th><td>Ministry of MSME</td><td>Available on request</td><td><a class="text-link" href="https://udyamregistration.gov.in/Udyam_Verify.aspx">Udyam verification</a></td></tr>
+        <tr><th scope="row">RCMC<small>Registration-Cum-Membership Certificate</small></th><td>APEDA</td><td>Available on request</td><td><a class="text-link" href="https://apeda.gov.in/exporter-directory">APEDA exporter directory</a></td></tr>
+        <tr><th scope="row">FSSAI<small>Food safety registration</small></th><td>Food Safety and Standards Authority of India</td><td>Details unavailable</td><td><a class="text-link" href="https://foscos.fssai.gov.in/">FoSCoS portal</a></td></tr>
+        <tr><th scope="row">GST<small>Goods and Services Tax</small></th><td>Government of India</td><td>Available on request</td><td><a class="text-link" href="https://services.gst.gov.in/services/searchtp">GST taxpayer search</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="on-dark bg-forest-900 text-white py-24">
+  <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-14">
+    <div>
+      <h2 class="font-display text-4xl font-bold">Request a quote</h2>
+      <p class="mt-4 text-white/85 max-w-md leading-relaxed">Tell us the variety, the quantity and where it has to go. If you are not sure which rice you need, just call.</p>
+      <dl class="contact-list mt-8">
+        <div><dt>Phone and WhatsApp</dt><dd><a class="phone" href="tel:+919344830263">+91 93448 30263</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:nandhaatraders@gmail.com">nandhaatraders@gmail.com</a></dd></div>
+        <div><dt>Address</dt><dd>17/A Kadai Veedi, Poolambadi,<br>Perambalur, Tamil Nadu, India – 621110</dd></div>
+        <div><dt>Open</dt><dd>Monday to Saturday, 9:00 AM to 7:00 PM</dd></div>
+      </dl>
+    </div>
+    <form id="enquiryForm" class="quote-form">
+      <h3 class="font-display text-2xl font-bold text-forest-800">Send enquiry via WhatsApp</h3>
+      <div class="quote-fields">
+      <div>
+        <label for="enq-name">Your name or business (required)</label>
+        <input required id="enq-name" name="name" autocomplete="name" class="field" />
+      </div>
+      <div>
+        <label for="enq-city">City or delivery location</label>
+        <input id="enq-city" name="city" autocomplete="address-level2" class="field" />
+      </div>
+      <div class="wide">
+        <label for="enq-product">Rice variety</label>
+        <select id="enq-product" name="product" autocomplete="off" class="field">
+          <option>Idli Rice</option><option>Ponni Rice</option><option>Boiled Rice</option><option>Raw Rice</option><option>Seeraga Samba</option><option>Sona Masoori</option><option>Ponni Boiled Rice</option><option>Karuppu Kavuni</option><option>Mappillai Samba</option><option>Kichili Samba</option><option>Broken Rice</option>
+        </select>
+      </div>
+      <div class="wide">
+        <label for="enq-msg">What you need</label>
+        <textarea id="enq-msg" name="msg" rows="3" placeholder="Quantity, packing, when you need it" class="field"></textarea>
+      </div>
+      </div>
+      <button type="submit" class="mt-5 w-full inline-flex items-center justify-center gap-2 bg-forest-800 hover:bg-forest-700 text-white font-bold py-4 btn transition"><i class="fa-brands fa-whatsapp text-xl text-harvest-400" aria-hidden="true"></i> Send on WhatsApp</button>
+      <p class="mt-3 text-sm text-slateink/75">Opens WhatsApp with your details pre-filled. No data is stored.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+</main>
+<footer class="on-dark bg-forest-900 border-t border-white/10 text-white/70 text-sm">
+  <div class="max-w-7xl mx-auto px-5 pt-10 pb-28 md:pb-10 flex flex-col md:flex-row gap-6 md:gap-8 items-start md:items-center justify-between">
+    <div class="flex items-start gap-4">
+      <div class="h-12 w-12 bg-white p-1 border border-white/20 flex items-center justify-center shrink-0 mt-0.5">
+        <img src="logo-nandha-approved.png" alt="Nandha Traders logo" class="h-full w-full object-contain" width="1254" height="1254" loading="lazy" />
+      </div>
+      <div class="flex flex-col gap-1 text-xs sm:text-sm">
+        <p class="font-medium text-white/90">Nandha Traders, 17/A Kadai Veedi, Poolambadi, Perambalur, Tamil Nadu, India – 621110</p>
+        <p class="text-harvest-400 font-semibold">Since 2000 · 25+ years of experience</p>
+        <p class="text-white/60 italic">Indian Roots. Global Connections. Quality in Every Grain.</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-6 text-xs sm:text-sm shrink-0 self-start md:self-center">
+      <a href="mailto:nandhaatraders@gmail.com" class="hover:text-harvest-400 whitespace-nowrap transition"><i class="fa-regular fa-envelope mr-1.5"></i>nandhaatraders@gmail.com</a>
+      <a href="#top" class="hover:text-harvest-400 whitespace-nowrap transition">Back to top <i class="fa-solid fa-arrow-up ml-1"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Phones only: call and WhatsApp stay within thumb reach. Larger screens have both in the header. -->
+<div class="md:hidden fixed inset-x-0 bottom-0 z-30 flex gap-2 bg-linen-50 border-t border-linen-200 p-2" style="padding-bottom:calc(.5rem + env(safe-area-inset-bottom,0px))">
+  <a href="tel:+919344830263" class="flex-1 inline-flex items-center justify-center gap-2 bg-harvest-500 active:bg-harvest-400 text-forest-900 font-bold text-sm px-4 py-3.5 btn"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call now</a>
+  <a href="https://wa.me/919344830263" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 bg-forest-800 text-white font-bold text-sm px-4 py-3.5 btn"><i class="fa-brands fa-whatsapp text-lg text-harvest-400" aria-hidden="true"></i> WhatsApp</a>
+</div>
+
+<dialog id="ricePop" class="rice-pop" aria-labelledby="ricePopName">
+  <button type="button" class="rice-pop-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  <h2 id="ricePopName"></h2>
+  <p id="ricePopNote"></p>
+  <p>Rates change with the market. Ask us for today's rate.</p>
+  <div class="rice-pop-actions">
+    <a id="ricePopWa" class="btn" href="https://wa.me/919344830263" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Ask on WhatsApp</a>
+    <a id="ricePopForm" class="btn" href="#enquiryForm">Fill the quote form</a>
+    <a class="btn" href="tel:+919344830263">Call +91 93448 30263</a>
+  </div>
+</dialog>
+
+<script>
+
+// Choosing a variety selects it on the enquiry form and opens its pop-up.
+// Without <dialog> support the link simply goes to the form.
+const pop=document.getElementById('ricePop');
+document.querySelectorAll('[data-variety]').forEach(a=>a.addEventListener('click',e=>{
+  const name=a.dataset.variety;
+  document.getElementById('enq-product').value=name;
+  if(!pop.showModal || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  document.getElementById('ricePopName').textContent=name;
+  document.getElementById('ricePopNote').textContent=a.querySelector('small').textContent+'.';
+  document.getElementById('ricePopWa').href='https://wa.me/919344830263?text='+encodeURIComponent(`Hello Nandha Traders,\nPlease share today's rate for ${name}.`);
+  pop.showModal();
+}));
+pop.querySelector('.rice-pop-close').addEventListener('click',()=>pop.close());
+pop.addEventListener('click',e=>{
+  if(e.target!==pop) return;
+  const r=pop.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) pop.close();
+});
+document.getElementById('ricePopForm').addEventListener('click',e=>{
+  e.preventDefault();
+  pop.close();
+  document.getElementById('enquiryForm').scrollIntoView();
+  document.getElementById('enq-name').focus({preventScroll:true});
+  const field=document.getElementById('enq-product');
+  field.classList.add('picked');
+  setTimeout(()=>field.classList.remove('picked'),1700);
+});
+
+const mb=document.getElementById('menuBtn'), mm=document.getElementById('mobileMenu'), ms=document.getElementById('menuScrim');
+const setMenu=open=>{
+  const isOpen = typeof open === 'boolean' ? open : mm.classList.contains('hidden');
+  mm.classList.toggle('hidden', !isOpen);
+  ms.classList.toggle('hidden', !isOpen);
+  mb.setAttribute('aria-expanded', String(isOpen));
+  mb.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  const bars = mb.querySelector('.fa-bars');
+  const xmark = mb.querySelector('.fa-xmark');
+  if (bars) bars.classList.toggle('hidden', isOpen);
+  if (xmark) xmark.classList.toggle('hidden', !isOpen);
+  if (isOpen) {
+    const firstLink = mm.querySelector('a');
+    if (firstLink) firstLink.focus();
+  } else {
+    mb.focus();
+  }
+};
+mb.onclick=()=>setMenu();
+ms.onclick=()=>setMenu(false);
+document.querySelectorAll('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+window.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !mm.classList.contains('hidden')) setMenu(false);
+});
+window.addEventListener('resize', () => {
+  if (window.innerWidth >= 1024 && !mm.classList.contains('hidden')) setMenu(false);
+});
+
+document.getElementById('enquiryForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const name = (f.get('name') || '').trim();
+  const city = (f.get('city') || '').trim();
+  const product = (f.get('product') || '').trim();
+  const msg = (f.get('msg') || '').trim();
+  if (!name) {
+    document.getElementById('enq-name')?.focus();
+    return;
+  }
+  const lines = ['Hello Nandha Traders,', `Name: ${name}`];
+  if (city) lines.push(`Location: ${city}`);
+  if (product) lines.push(`Product: ${product}`);
+  if (msg) lines.push(`Requirement: ${msg}`);
+  const body = lines.join('\n');
+  window.open(`https://wa.me/919344830263?text=${encodeURIComponent(body)}`, '_blank', 'noopener,noreferrer');
+});
+
+
+const steps=[['Source','We buy through farming and milling networks in Tamil Nadu.'],['Select and clean','The rice is cleaned and graded to standard trade specifications.'],['Pack','It goes into jute or cloth bags, or your own packing.'],['Dispatch','We arrange a carrier to your godown or kitchen.']];
+document.getElementById('steps').innerHTML=steps.map(([t,d],n)=>`<li class="flex gap-5"><span class="shrink-0 w-11 font-display font-bold text-3xl leading-none text-harvest-600">${n+1}</span><div><h3 class="font-bold text-lg text-forest-800">${t}</h3><p class="text-sm text-slateink/75 leading-relaxed mt-1">${d}</p></div></li>`).join('');
+
+const faq=[['Who do you supply?','We supply hotels, caterers, tiffin centres, institutions, retailers and distributors across South India.'],['Do you deliver outside Tamil Nadu?','Dispatch across South India can be arranged depending on destination and requirements. Message us on WhatsApp to discuss your location.'],['How do I get today\'s rates?','Rates change with the market. Call or WhatsApp us for current trade rates.'],['Can I get a sample first?','It depends on the variety and the quantity. Ask us on WhatsApp and we will tell you what is possible.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details class="faq-item"><summary class="cursor-pointer list-none flex justify-between items-center gap-4 font-bold text-forest-800">${q}<i class="faq-ic fa-solid fa-plus text-harvest-600 transition"></i></summary><p>${a}</p></details>`).join('');
+
+// Photos and main text appear once, for items that start below the screen
+if('IntersectionObserver' in window){
+  const show=el=>{
+    io.unobserve(el);
+    el.classList.add('pop-in');
+    el.classList.remove('pop-wait');
+  };
+  const io=new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting) show(x.target); }),{threshold:.1});
+  // Fast scrolling or a menu jump can skip items, so show whatever is already above the screen
+  addEventListener('scrollend',()=>document.querySelectorAll('.pop-wait').forEach(el=>{
+    if(el.getBoundingClientRect().top<innerHeight*.9) show(el);
+  }));
+  document.querySelectorAll('#about h2, #about img, .about-text p, .aims>div, #products h2, .wipe, .cat-group, .why-layout>h2, .why-list>div, .buyers, .wipe+div>h2, #steps li, .faq-layout>div, .reg-table tbody tr, .contact-list>div, .quote-form').forEach(el=>{
+    if(el.getBoundingClientRect().top<innerHeight) return;
+    el.style.setProperty('--pop-delay',[...el.parentElement.children].indexOf(el)*(el.matches('li,tr,.why-list>div,.aims>div,.contact-list>div')?90:0)+'ms');
+    el.classList.add('pop-wait');
+    io.observe(el);
+  });
+}
+
+// Mark the menu link for the section across the upper part of the screen
+if('IntersectionObserver' in window){
+  const spy=new IntersectionObserver(es=>es.forEach(x=>{
+    document.querySelectorAll(`.main-nav a[href="#${x.target.id}"], .menu-links a[href="#${x.target.id}"]`).forEach(a=>{
+      if(x.isIntersecting) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    });
+  }),{rootMargin:'-35% 0px -64% 0px'});
+  ['home','about','products','why','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+}
+</script>
+</body>
+</html>
